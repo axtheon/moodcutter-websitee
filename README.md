@@ -1,5 +1,4 @@
 # MoodCutter
 
-Landing page for MoodCutter, launching soon. Plain HTML and CSS, no JavaScript and no animations.
-
-Contact: abdullah.dev4220@gmail.com
+This repository is archived because we no longer needed this public page repository for our website, and we have shifted
+to a ***private repository*** for our website to maintain the ***confidentiality*** of the web app. For any inquiries: **Contact:** muhammad@moodcutter.com
